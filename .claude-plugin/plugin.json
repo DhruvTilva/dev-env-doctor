@@ -1,0 +1,11 @@
+{
+  "name": "dev-env-doctor",
+  "description": "Preflight checks for local dev environments: validate env vars, services, and tool versions with safe fix suggestions.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Dhruv Tilva"
+  },
+  "keywords": ["dx", "onboarding", "env", "healthcheck", "devtools"],
+  "license": "MIT",
+  "repository": "https://github.com/DhruvTilva/dev-env-doctor"
+}
