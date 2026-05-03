@@ -1,6 +1,32 @@
 # Dev Environment Doctor
 
-Preflight checks for local dev environments. This plugin validates environment variables, local services, and tool versions, and suggests safe fixes. It never modifies files or restarts services.
+Local dev breaks for the same reasons every time: missing env vars, services that are down, and version drift. This plugin runs a fast, read-only check and tells you exactly what is wrong and how to fix it. No guessing, no "works on my machine" surprises.
+
+## The Problem
+
+- Missing environment variables lead to cryptic runtime errors
+- Local services (db, cache, queue) fail silently or are misconfigured
+- Tool versions drift from project requirements
+- Debugging time gets burned on issues that are not code bugs
+
+## The Solution
+
+Run one command: `/dev-env-doctor:doctor`. It scans env vars, services, and versions, then returns actionable fixes. It is safe by default: read-only checks, no file edits, no service restarts.
+
+## Benefits
+
+- Save hours of setup and debugging time
+- Faster onboarding for new contributors
+- Fewer "it works on my machine" issues
+- Prevent hidden config errors before they ship
+- Works across projects with common env files
+
+## When to Use This
+
+- Starting a new project locally
+- After pulling new changes
+- Before running tests or CI locally
+- When something "suddenly broke" on your machine
 
 ## What It Checks
 
